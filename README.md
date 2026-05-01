@@ -1,5 +1,7 @@
 # Customer Churn Prediction System
 
+## 🚀 Live Demo → [Click Here](https://customer-churn-prediction-jiunirmyc3djqn9yfhvctb.streamlit.app/)
+
 ## 🎯 Business Problem
 
 Customer churn represents a significant revenue leakage for telecom companies. On average, acquiring a new customer costs 5-25x more than retaining an existing one. Without predictive intervention, companies lose high-value customers to competitors without warning.
